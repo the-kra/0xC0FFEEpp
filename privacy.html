@@ -1,210 +1,33 @@
 <!DOCTYPE html>
-<html lang="de">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Datenschutzerklärung – 0xC0FFEE++</title>
-    <link rel="icon" type="image/png" href="favicon.png">
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
-        body {
-            font-family: 'Georgia', serif;
-            background: linear-gradient(135deg, #2a1608 0%, #1a0d04 100%);
-            color: #e8d4a8;
-            min-height: 100vh;
-            padding: 40px 20px;
-            line-height: 1.7;
-        }
-
-        .container {
-            max-width: 720px;
-            margin: 0 auto;
-            background: rgba(40, 22, 12, 0.6);
-            border: 1px solid rgba(140, 95, 50, 0.3);
-            border-radius: 16px;
-            padding: 50px 40px;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
-        }
-
-        h1 {
-            color: #e8b850;
-            font-size: 2.2em;
-            margin-bottom: 8px;
-            font-weight: 900;
-        }
-
-        .subtitle {
-            color: #b89866;
-            font-style: italic;
-            font-size: 1em;
-            margin-bottom: 30px;
-        }
-
-        h2 {
-            color: #e8b850;
-            font-size: 1.4em;
-            margin-top: 32px;
-            margin-bottom: 12px;
-            font-weight: bold;
-        }
-
-        p {
-            margin-bottom: 16px;
-            color: #d4b478;
-        }
-
-        ul {
-            margin-left: 20px;
-            margin-bottom: 16px;
-            color: #d4b478;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        strong {
-            color: #f5d896;
-        }
-
-        .highlight {
-            background: rgba(140, 95, 50, 0.15);
-            border-left: 4px solid #e8b850;
-            padding: 16px 20px;
-            margin: 20px 0;
-            border-radius: 4px;
-        }
-
-        .highlight p {
-            margin: 0;
-            color: #e8d4a8;
-        }
-
-        a {
-            color: #e8b850;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        /* Brand-Name immer in Monospace damit die Null klar ist */
-        .brand {
-            font-family: 'Courier New', monospace;
-            font-weight: bold;
-            letter-spacing: 0.5px;
-        }
-
-        .footer {
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid rgba(140, 95, 50, 0.3);
-            text-align: center;
-            color: #8a6c40;
-            font-size: 0.9em;
-            font-style: italic;
-        }
-
-        .home-link {
-            display: inline-block;
-            margin-bottom: 30px;
-            color: #b89866;
-            text-decoration: none;
-            font-style: italic;
-        }
-
-        .home-link:hover {
-            color: #e8b850;
-        }
-    </style>
-</head>
-<body>
-    <div class="container">
-        <a href="index.html" class="home-link">← zurück zur Startseite</a>
-
-        <h1>Datenschutzerklärung</h1>
-        <p class="subtitle"><span class="brand">0xC0FFEE++</span> · Stand: Mai 2026</p>
-
-        <div class="highlight">
-            <p><strong>Kurz zusammengefasst:</strong> Diese App sammelt, speichert oder überträgt <strong>keinerlei persönliche Daten</strong>. Alle Eingaben bleiben ausschließlich auf deinem Gerät.</p>
-        </div>
-
-        <h2>1. Verantwortlicher</h2>
-        <p>
-            DI Theodor Kranz BSc BEd<br>
-            Kärnten, Österreich<br>
-            Kontakt: <a href="mailto:Theodor.kranz.labs@gmail.com">Theodor.kranz.labs@gmail.com</a>
-        </p>
-
-        <h2>2. Welche Daten werden verarbeitet?</h2>
-        <p>
-            Die App <strong><span class="brand">0xC0FFEE++</span></strong> verarbeitet ausschließlich folgende Daten:
-        </p>
-        <ul>
-            <li><strong>Kaffee-Zähler</strong> (Anzahl der eingegebenen Kaffees)</li>
-            <li><strong>Preis pro Kaffee</strong> (vom Nutzer selbst eingestellt)</li>
-            <li><strong>Sound-Einstellung</strong> (an/aus)</li>
-        </ul>
-        <p>
-            Diese Daten werden <strong>ausschließlich lokal auf deinem iPhone</strong> in der App-eigenen Speicherumgebung (UserDefaults) abgelegt. Sie werden <strong>nicht</strong> an Server, Drittanbieter oder den Entwickler übertragen.
-        </p>
-
-        <h2>3. Was wird NICHT erfasst?</h2>
-        <ul>
-            <li>Keine Namen, Adressen oder Kontaktdaten</li>
-            <li>Keine Standortdaten</li>
-            <li>Keine Geräte-Identifikatoren</li>
-            <li>Keine Nutzungs- oder Analyse-Daten (kein Tracking)</li>
-            <li>Keine Werbung, keine Werbe-IDs</li>
-            <li>Keine Cookies</li>
-            <li>Keine Verbindung zu Cloud-Diensten oder externen Servern</li>
-        </ul>
-
-        <h2>4. Berechtigungen</h2>
-        <p>
-            Die App benötigt folgende Berechtigungen:
-        </p>
-        <ul>
-            <li><strong>Haptisches Feedback (Vibration):</strong> Für die Spürbarkeit beim Drücken des Coin-Buttons</li>
-            <li><strong>Audio-Wiedergabe:</strong> Für die Münz- und Kassen-Sounds</li>
-        </ul>
-        <p>
-            Es werden <strong>keine</strong> sensiblen Berechtigungen wie Kamera, Mikrofon, Kontakte, Standort oder Internet verwendet.
-        </p>
-
-        <h2>5. Datenlöschung</h2>
-        <p>
-            Da alle Daten ausschließlich lokal gespeichert werden, kannst du sie jederzeit löschen:
-        </p>
-        <ul>
-            <li>Indem du die App vom iPhone löschst (alle Daten werden mitgelöscht)</li>
-            <li>Oder durch das Zurücksetzen des Zählers in der App selbst</li>
-        </ul>
-
-        <h2>6. Kinder</h2>
-        <p>
-            Die App ist für alle Altersgruppen geeignet. Da keine Daten erfasst werden, ist auch die Nutzung durch Kinder unbedenklich.
-        </p>
-
-        <h2>7. Änderungen dieser Datenschutzerklärung</h2>
-        <p>
-            Sollte sich die App in Zukunft ändern und neue Funktionen hinzukommen, die eine Datenverarbeitung erforderlich machen, wird diese Datenschutzerklärung entsprechend aktualisiert.
-        </p>
-
-        <h2>8. Kontakt</h2>
-        <p>
-            Bei Fragen zum Datenschutz erreichst du den Entwickler unter:<br>
-            <a href="mailto:Theodor.kranz.labs@gmail.com">Theodor.kranz.labs@gmail.com</a>
-        </p>
-        <p>
-            Allgemeine Fragen zur App findest du auch in unserer <a href="support.html">Support-FAQ</a>.
-        </p>
-
-        <div class="footer">
-            <p><span class="brand">0xC0FFEE++</span> · Made with ☕ in Kärnten · 2026</p>
-        </div>
-    </div>
-</body>
-</html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CoffeeCounter – Datenschutz / Privacy</title><meta name="description" content="CoffeeCounter – Kaffeekasse, Statistik und Chip für Büro und Werkstatt. Coffee tally for offices.">
+<style>
+:root{--bg:#160d07;--card:#24160c;--line:#4a3220;--gold:#e9b44c;--text:#f3e6d2;--mute:#b9a48a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#3a2413,var(--bg));color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font:700 22px "Courier New",monospace;color:var(--gold);text-decoration:none}
+nav a{color:var(--mute);text-decoration:none;margin-left:16px}nav a:hover,nav a[aria-current]{color:var(--gold)}
+.lang{background:none;border:1px solid var(--line);color:var(--text);border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer;margin-left:16px}
+.lang:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1{font:700 clamp(34px,7vw,58px)/1.1 Georgia,serif;margin:56px 0 6px;color:var(--gold)}
+.claim{font:italic 22px Georgia,serif;color:var(--text);margin:0 0 18px}
+h2{font:700 24px Georgia,serif;color:var(--gold);margin:44px 0 10px}
+h3{font-size:18px;margin:0 0 4px;color:var(--text)}
+p,li{color:var(--text)}.mute{color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card p{margin:0;color:var(--mute);font-size:16px}
+a{color:var(--gold)}footer{margin-top:60px;padding-top:18px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+[data-lang]{display:none}html[lang=de] [data-lang=de],html[lang=en] [data-lang=en]{display:revert}
+</style>
+<script>
+(function(){var s=localStorage.getItem("lang")||((navigator.language||"de").slice(0,2)=="de"?"de":"en");
+function set(l){document.documentElement.lang=l;localStorage.setItem("lang",l);var b=document.getElementById("lang");if(b){b.textContent=l=="de"?"English":"Deutsch";}}
+set(s);document.addEventListener("DOMContentLoaded",function(){set(document.documentElement.lang);document.getElementById("lang").onclick=function(){set(document.documentElement.lang=="de"?"en":"de")}})})();
+</script></head><body><div class="wrap">
+<header><a class="brand" href="index.html">CoffeeCounter</a>
+<nav><a href="index.html"><span data-lang="de">App</span><span data-lang="en">App</span></a><a href="support.html"><span data-lang="de">Hilfe</span><span data-lang="en">Support</span></a><a href="privacy.html" aria-current="page"><span data-lang="de">Datenschutz</span><span data-lang="en">Privacy</span></a><button class="lang" id="lang" type="button">English</button></nav></header>
+<main><h1><span data-lang="de">Datenschutz</span><span data-lang="en">Privacy</span></h1><p class="mute"><span data-lang="de">Stand: 29. Dezember 2026</span><span data-lang="en">As of 29 December 2026</span></p><h2 data-lang="de">Kurz gesagt</h2><h2 data-lang="en">In short</h2><p data-lang="de">CoffeeCounter erfasst keine Daten über dich. Es gibt kein Konto, keinen Server, keine Werbung und kein Tracking. Alles, was du in der App einträgst, bleibt auf deinem Gerät.</p><p data-lang="en">CoffeeCounter collects no data about you. There is no account, no server, no advertising and no tracking. Everything you enter in the app stays on your device.</p><h2 data-lang="de">Was auf dem Gerät gespeichert wird</h2><h2 data-lang="en">What is stored on the device</h2><p data-lang="de">Namen oder Kürzel der Personen, die Kennung aufgelegter NFC-Chips, Zählerstände, das Logbuch mit Zeitpunkt, Ort, Bohne und Bewertung, die Einstellungen sowie – falls eingetragen – Empfänger, IBAN und Bezahl-Link der Kaffeekasse. Von einer PIN und vom Notfall-Code wird nur ein Prüfwert gespeichert, nicht die Ziffern.</p><p data-lang="en">Names or codes of people, the identifier of NFC tags held to the device, counters, the log with time, place, bean and rating, the settings and – if entered – recipient, IBAN and payment link of the coffee fund. Only a check value of a PIN and of the recovery code is stored, not the digits.</p><h2 data-lang="de">NFC</h2><h2 data-lang="en">NFC</h2><p data-lang="de">Die App liest ausschließlich die Kennung eines Chips, um Personen zu unterscheiden. Sie schreibt nichts auf den Chip und liest keine weiteren Inhalte.</p><p data-lang="en">The app only reads the identifier of a tag to tell people apart. It writes nothing to the tag and reads no other content.</p><h2 data-lang="de">Standort</h2><h2 data-lang="en">Location</h2><p data-lang="de">Der Standort wird nur verwendet, wenn du ihn für einen Ort übernimmst oder die automatische Ortswahl nutzt, und nur, während die App geöffnet ist. Die Koordinaten bleiben auf dem Gerät. Um daraus eine Adresse zu machen, fragt die App den Geocoding-Dienst von Apple; dabei werden die Koordinaten an Apple übermittelt. Du kannst den Zugriff jederzeit in den iOS-Einstellungen entziehen.</p><p data-lang="en">Location is only used when you save it for a place or use automatic place selection, and only while the app is open. The coordinates stay on the device. To turn them into an address, the app asks Apple's geocoding service; the coordinates are sent to Apple for this. You can withdraw access at any time in iOS Settings.</p><h2 data-lang="de">Bezahlen</h2><h2 data-lang="en">Payments</h2><p data-lang="de">CoffeeCounter bewegt kein Geld. Der Zahlcode enthält Empfänger, IBAN, Betrag und Verwendungszweck und wird nur auf dem Bildschirm angezeigt. Die Überweisung erfolgt in deiner Banking-App. Ein hinterlegter Bezahl-Link öffnet die Seite des jeweiligen Anbieters; dort gelten dessen Bedingungen.</p><p data-lang="en">CoffeeCounter moves no money. The payment code contains recipient, IBAN, amount and reference and is only shown on screen. The transfer happens in your banking app. A stored payment link opens the provider's page, where the provider's terms apply.</p><h2 data-lang="de">Teilen und Sicherung</h2><h2 data-lang="en">Sharing and backup</h2><p data-lang="de">Abrechnung, Logbuch, Bericht, Einladungs-Code und Sicherung verlassen das Gerät nur, wenn du sie selbst über das Teilen-Menü weitergibst.</p><p data-lang="en">Bills, log, report, invitation code and backup leave the device only when you share them yourself via the share sheet.</p><h2 data-lang="de">Löschen</h2><h2 data-lang="en">Deletion</h2><p data-lang="de">„Alle Daten löschen“ in der Verwaltung oder das Löschen der App entfernt alle Daten vom Gerät.</p><p data-lang="en">“Delete all data” in administration or deleting the app removes all data from the device.</p><h2 data-lang="de">Kontakt</h2><h2 data-lang="en">Contact</h2><p data-lang="de">Verantwortlich: Theodor Kranz (kranzlab), Österreich. E-Mail: Theodor.kranz.lab@gmail.com</p><p data-lang="en">Responsible: Theodor Kranz (kranzlab), Austria. Email: Theodor.kranz.lab@gmail.com</p></main>
+<footer><span data-lang="de">CoffeeCounter · est 2026 · eine App von kranzlab, Theodor Kranz</span><span data-lang="en">CoffeeCounter · est 2026 · an app by kranzlab, Theodor Kranz</span> · <a href="mailto:Theodor.kranz.lab@gmail.com">Theodor.kranz.lab@gmail.com</a></footer>
+</div></body></html>
